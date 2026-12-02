@@ -40,7 +40,7 @@ public:
             unite(p[0], p[1]);
         }
 
-        map<int, vector<int>> mp; // root,indices ;
+        map<int, vector<int>> mp; 
 
         for (int i = 0; i < n; i++) {
             mp[find(i)].push_back(i);
