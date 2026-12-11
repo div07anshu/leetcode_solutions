@@ -33,7 +33,7 @@ public:
             if (lis.size() == limit) {
                 auto it = lis.begin();
                 mp.erase(it->first);
-                lis.pop_front();
+                lis.erase(it);
             }
 
             lis.push_back({key, value});
