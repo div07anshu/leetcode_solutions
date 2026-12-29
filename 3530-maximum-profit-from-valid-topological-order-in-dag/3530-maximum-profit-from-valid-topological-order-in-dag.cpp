@@ -1,7 +1,7 @@
 using vvi = vector<vector<int>>;
 using vi = vector<int>;
 
-int dp[1 << 23];
+int dp[1 << 22];
 class Solution {
 public:
     vector<vector<int>> adj;
